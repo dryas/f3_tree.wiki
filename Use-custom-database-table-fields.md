@@ -18,4 +18,4 @@ You can also do this for all fields in the database table. So for example if you
 
 You can do this by passing the following parameters to the class constructor:
 
-`$f3t = new F3_Tree($f3->get('DB'), 'category', 'id', 'name', 'lft', 'rgt',' parent);`
+`$f3t = new F3_Tree($f3->get('DB'), 'category', 'id', 'name', 'lft', 'rgt','parent');`
