@@ -12,8 +12,6 @@ _A Tree helper for the PHP Fat-Free framework (F3) implementing the modified pre
 ## Detailed Information
 
 * [Use custom database table/fields](https://github.com/dryas/f3_tree/wiki/Use-custom-database-table-fields)
-```php
-add()
-```
+```php add() ```
 * [Copy an element](https://github.com/dryas/f3_tree/wiki/Copy-an-element)
 * [Delete an element](https://github.com/dryas/f3_tree/wiki/Delete-an-element)
