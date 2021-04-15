@@ -16,19 +16,19 @@ You can use the "add()" method of the class to add a new element to the tree:
 
 `// add a new topmost node`
 `$node = $f3p->add(0, 'Main');`
- 
+` `
 `// add a child node`
 `$f3p->add($node, 'Child 1');`
- 
+` `
 `// add another child node`
 `$f3p->add($node, 'Child 2');`
- 
+` `
 `// insert a third child node`
 `// notice the "1" as the last argument, instructing the script to insert the child node`
 `// as the second child node, after "Child 1"`
 `// remember that the trees are 0-based, meaning that the first node in a tree has the index 0!`
 `$f3p->add($node, 'Child 3', 1);`
- 
+` `
 `// and finally, insert a fourth child node`
 `// notice the "0" as the last argument, instructing the script to insert the child node`
 `// as the very first child node of the parent node`
