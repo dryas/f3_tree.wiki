@@ -3,7 +3,7 @@
 You can use the "copy()" method of the class to create a copy of an element (including its descendant elements) as the child element of a given element:
 
 ```php
-`mixed copy ( integer $source , integer $target , [ integer $position = false] )`
+mixed copy ( integer $source , integer $target , [ integer $position = false] )
 ```
 
 | Type | Name | Description |
