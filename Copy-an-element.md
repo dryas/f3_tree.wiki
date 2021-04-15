@@ -14,9 +14,10 @@ You can use the "copy()" method of the class to create a copy of an element (inc
 
 ## Example
 
-`// insert a topmost element<br>
-$element = $f3t->add(0, 'Main');<br><br>
- 
+```php
+// insert a topmost element
+$element = $f3t->add(0, 'Main');
+
 // add a child element<br>
 $child1 = $f3t->add($element, 'Child 1');<br><br>
  
@@ -25,3 +26,4 @@ $child2 = $f3t->add($element, 'Child 2');<br><br>
  
 // create a copy of "Child 2" element and put it as "Child 1"'s child<br>
 $f3t->copy($child2, $child1);`
+```
