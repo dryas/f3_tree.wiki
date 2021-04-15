@@ -18,12 +18,12 @@ You can use the "copy()" method of the class to create a copy of an element (inc
 // insert a topmost element
 $element = $f3t->add(0, 'Main');
 
-// add a child element<br>
-$child1 = $f3t->add($element, 'Child 1');<br><br>
+// add a child element
+$child1 = $f3t->add($element, 'Child 1');
  
-// add another child element<br>
-$child2 = $f3t->add($element, 'Child 2');<br><br>
+// add another child element
+$child2 = $f3t->add($element, 'Child 2');
  
-// create a copy of "Child 2" element and put it as "Child 1"'s child<br>
+// create a copy of "Child 2" element and put it as "Child 1"'s child
 $f3t->copy($child2, $child1);`
 ```
