@@ -1,6 +1,6 @@
 If you want to use a custom database table or fields, you can define them via the constructor of the f3_tree class:
 
-`F3_Tree(resource &$link , [ string $table_name = 'f3tree'] , [ string $id_column = 'id'] , [ string $title_column = 'title'] , [ string $left_column = 'lft_id'] , [ string $right_column = 'rgt_id'] , [ string $parent_column = 'parent_id']`
+`F3_Tree( resource &$link , [ string $table_name = 'f3tree'] , [ string $id_column = 'id'] , [ string $title_column = 'title'] , [ string $left_column = 'lft_id'] , [ string $right_column = 'rgt_id'] , [ string $parent_column = 'parent_id'] )`
 
 So if you want to change the table name, simple pass it to the class constructor as the second parameter:
 
