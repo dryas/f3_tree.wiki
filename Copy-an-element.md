@@ -14,14 +14,14 @@ You can use the "copy()" method of the class to create a copy of an element (inc
 
 ## Example
 
-`// insert a topmost node`<br>
+`// insert a topmost element`<br>
 `$node = $mptt->add(0, 'Main');`<br><br>
  
-`// add a child node`<br>
+`// add a child element`<br>
 `$child1 = $mptt->add($node, 'Child 1');`<br><br>
  
-`// add another child node`<br>
+`// add another child element`<br>
 `$child2 = $mptt->add($node, 'Child 2');`<br><br>
  
-`// create a copy of "Child 2" node and put it as "Child 1"'s child`<br>
+`// create a copy of "Child 2" element and put it as "Child 1"'s child`<br>
 `$mptt->copy($child2, $child1);`
