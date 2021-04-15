@@ -7,7 +7,7 @@ F3_Tree( resource &$link , [ string $table_name = 'f3tree'] , [ string $id_colum
 <br>So if you want to change the table name, simple pass it to the class constructor as the second parameter:
 
 ```php
-$f3t = new F3_Tree($f3->get('DB'), 'custom_table_name');
+$f3t = new F3_Tree($f3->get('DB'), '[ custom_table_name ]');
 ```
 
 You can also do this for all fields in the database table. So for example if you want to use the following table as a base to store the tree structure:
