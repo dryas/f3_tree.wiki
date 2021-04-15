@@ -7,7 +7,7 @@ _A Tree helper for the PHP Fat-Free framework (F3) implementing the modified pre
 * [What is Modified Preorder Tree Traversal?](https://github.com/dryas/f3_tree#what-is-modified-preorder-tree-traversal)
 * [Requirements](https://github.com/dryas/f3_tree#requirements)
 * [Installation](https://github.com/dryas/f3_tree#installation)
-* [Fast Example](https://github.com/dryas/f3_tree#how-to-use)
+* [Simple Example](https://github.com/dryas/f3_tree#how-to-use)
 
 ## Detailed Information
 
