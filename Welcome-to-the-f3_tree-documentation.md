@@ -1,5 +1,3 @@
-# Welcome to the f3_tree documentation
-
 _A Tree helper for the PHP Fat-Free framework (F3) implementing the modified preorder tree traversal algorithm_
 
 ## Overview
